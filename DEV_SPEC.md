@@ -1,20 +1,6 @@
 <!-- Dev specification skeleton for the project. Fill sections with details later. -->
 # Developer Specification (DEV_SPEC)
 
-> 版本：0.1 — 文档结构草案
-
-## 目录
-
-- 项目概述
-- 核心特点
-- 技术选型
-- 测试方案
-- 系统架构与模块设计
-- 项目排期
-- 可扩展性与未来展望
-
----
-
 ## 1. 项目概述
 本项目基于多阶段检索增强生成（RAG, Retrieval-Augmented Generation）与模型上下文协议（MCP, Model Context Protocol）设计，目标是搭建一个可扩展、高可观测、易迭代的智能问答与知识检索框架。
 
